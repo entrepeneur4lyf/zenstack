@@ -54,7 +54,7 @@
         "h3": "^1.8.2",
         "hono": "^4.6.3",
         "isomorphic-fetch": "^3.0.0",
-        "next": "14.2.4",
+        "next": "14.2.32",
         "nuxt": "^3.7.4",
         "reflect-metadata": "^0.2.2",
         "supertest": "^6.3.3"
