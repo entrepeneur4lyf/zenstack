@@ -106,7 +106,7 @@
         "react": "18.2.0",
         "react-test-renderer": "^18.2.0",
         "replace-in-file": "^7.0.1",
-        "svelte": "^4.2.1",
+        "svelte": "^5.51.5",
         "swr": "^2.0.3",
         "tmp": "^0.2.3",
         "vue": "^3.3.4"
